@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Revo — ваш персонализированный кофе. Премиальные сорта кофе с доставкой по России.">
+    <meta name="keywords" content="кофе, премиальный кофе, купить кофе, кофе в зернах, молотый кофе">
+    <title>Revo — Ваш персонализированный кофе</title>
+    
+    <!-- Фавиконка -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/IC_coffee.png">
+    
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="header__container container">
+            <a href="#home" class="header__logo">
+                <img src="assets/img/LOGO.png" alt="Revo — Ваш персонализированный кофе">
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">О&nbsp;нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#products" class="nav__link">Наш кофе</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#advantages" class="nav__link">Преимущества</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacts" class="nav__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <a href="#cart" class="header__cart">
+                <img src="assets/icons/shopping-cart-3.png" alt="Корзина" width="24" height="24">
+            </a>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Главная секция / Hero Banner -->
+        <section id="home" class="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Откройте для себя идеальный кофе</h1>
+                    <p class="hero__text">
+                        Премиальные сорта кофе, обжаренные с&nbsp;любовью специально для вас. 
+                        Каждая чашка&nbsp;— это уникальный опыт, созданный из&nbsp;лучших зерен 
+                        со&nbsp;всего мира.
+                    </p>
+                    <a href="#products">
+                        <button type="button" class="button">Выбрать кофе</button>
+                    </a>
+                </div>
+                <div class="hero__image">
+                    <img src="assets/img/banner.png" alt="Ароматный кофе Revo" width="600" height="400">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "О нас" -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="about__title">О&nbsp;компании Revo</h2>
+                <div class="about__grid">
+                    <article class="feature">
+                        <img src="assets/icons/IC_coffee.png" alt="Иконка кофе" class="feature__icon" width="64" height="64">
+                        <h3 class="feature__title">Премиальное качество</h3>
+                        <p class="feature__text">
+                            Мы&nbsp;отбираем только лучшие зерна арабики и&nbsp;робусты с&nbsp;плантаций 
+                            Бразилии, Колумбии, Эфиопии и&nbsp;Индонезии. Каждая партия проходит строгий 
+                            контроль качества.
+                        </p>
+                    </article>
+                    
+                    <article class="feature">
+                        <img src="assets/icons/IC_Mountain.png" alt="Иконка горы" class="feature__icon" width="64" height="64">
+                        <h3 class="feature__title">Высокогорные плантации</h3>
+                        <p class="feature__text">
+                            Наш кофе выращивается на&nbsp;высоте от&nbsp;1200 до&nbsp;2000 метров над уровнем моря, 
+                            что придает ему насыщенный вкус и&nbsp;неповторимый аромат.
+                        </p>
+                    </article>
+                    
+                    <article class="feature">
+                        <img src="assets/icons/ic.png" alt="Иконка чашки" class="feature__icon" width="64" height="64">
+                        <h3 class="feature__title">Свежая обжарка</h3>
+                        <p class="feature__text">
+                            Мы&nbsp;обжариваем кофе небольшими партиями, чтобы сохранить максимум вкуса 
+                            и&nbsp;аромата. От&nbsp;обжарки до&nbsp;доставки проходит не&nbsp;более 7&nbsp;дней.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с продуктами -->
+        <section id="products" class="products">
+            <div class="container">
+                <div class="products__header">
+                    <h2 class="products__title">Наша коллекция кофе</h2>
+                    <p class="products__subtitle">
+                        Каждый сорт&nbsp;— это уникальное сочетание вкуса, аромата и&nbsp;послевкусия. 
+                        Выберите свой идеальный кофе.
+                    </p>
+                </div>
+                
+                <div class="products__grid">
+                    <!-- Товар 1 -->
+                    <article class="product">
+                        <img src="assets/img/IMAGE.png" alt="Кофе Revo Morning" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Morning</h3>
+                            <p class="product__description">
+                                Яркий и&nbsp;бодрящий купаж для идеального начала дня. 
+                                Ноты цитруса и&nbsp;молочного шоколада.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>590&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 2 -->
+                    <article class="product">
+                        <img src="assets/img/IMAGE (2).png" alt="Кофе Revo Espresso" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Espresso</h3>
+                            <p class="product__description">
+                                Классический итальянский эспрессо с&nbsp;насыщенным вкусом и&nbsp;плотной крема. 
+                                Ноты темного шоколада и&nbsp;орехов.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>650&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 3 -->
+                    <article class="product">
+                        <img src="assets/img/IMAGE (3).png" alt="Кофе Revo Evening" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Evening</h3>
+                            <p class="product__description">
+                                Мягкий и&nbsp;сбалансированный купаж для вечернего отдыха. 
+                                Ноты карамели и&nbsp;ванили с&nbsp;низким содержанием кофеина.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>590&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 4 -->
+                    <article class="product">
+                        <img src="assets/img/image (1).png" alt="Кофе Revo Decaf" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Decaf</h3>
+                            <p class="product__description">
+                                Декофеинизированный кофе с&nbsp;сохранением полного вкуса. 
+                                Идеально подходит для вечернего употребления.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>620&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 5 -->
+                    <article class="product">
+                        <img src="assets/img/image (6).png" alt="Кофе Revo Colombia" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Colombia</h3>
+                            <p class="product__description">
+                                Моносорт из&nbsp;региона Уила. Яркая кислотность, 
+                                ноты красных ягод и&nbsp;тростникового сахара.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>720&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 6 -->
+                    <article class="product">
+                        <img src="assets/img/image (7).png" alt="Кофе Revo Ethiopia" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Ethiopia</h3>
+                            <p class="product__description">
+                                Моносорт из&nbsp;региона Йиргачеффе. Цветочный аромат 
+                                с&nbsp;нотами бергамота и&nbsp;жасмина.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>750&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 7 -->
+                    <article class="product">
+                        <img src="assets/img/image (8).png" alt="Кофе Revo Brazil" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Brazil</h3>
+                            <p class="product__description">
+                                Классический бразильский кофе с&nbsp;мягким ореховым вкусом 
+                                и&nbsp;низкой кислотностью.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>680&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Товар 8 -->
+                    <article class="product">
+                        <img src="assets/img/pr-0018-r.png" alt="Набор кофе Revo" class="product__image" width="300" height="300">
+                        <div class="product__content">
+                            <h3 class="product__title">Дегустационный набор</h3>
+                            <p class="product__description">
+                                Попробуйте все наши сорта! Набор из&nbsp;7&nbsp;видов кофе 
+                                по&nbsp;100&nbsp;грамм каждый.
+                            </p>
+                            <div class="product__footer">
+                                <p class="product__price">
+                                    <strong>3&nbsp;990&nbsp;₽</strong>
+                                </p>
+                                <button type="button" class="button product__button">В&nbsp;корзину</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция преимуществ -->
+        <section id="advantages" class="advantages">
+            <div class="container">
+                <h2 class="advantages__title">Почему выбирают Revo</h2>
+                
+                <div class="advantages__grid">
+                    <article class="advantage">
+                        <img src="assets/icons/IC (1).png" alt="Бесплатная доставка" class="advantage__icon" width="80" height="80">
+                        <h3 class="advantage__title">Бесплатная доставка</h3>
+                        <p class="advantage__text">
+                            Доставляем заказы от&nbsp;2000&nbsp;₽ бесплатно по&nbsp;всей России. 
+                            Используем надежные транспортные компании.
+                        </p>
+                    </article>
+
+                    <article class="advantage">
+                        <img src="assets/icons/IC (2).png" alt="Гарантия качества" class="advantage__icon" width="80" height="80">
+                        <h3 class="advantage__title">Гарантия качества</h3>
+                        <p class="advantage__text">
+                            Если кофе вам не&nbsp;понравится, мы&nbsp;вернем деньги или заменим 
+                            на&nbsp;другой сорт в&nbsp;течение 14&nbsp;дней.
+                        </p>
+                    </article>
+
+                    <article class="advantage">
+                        <img src="assets/icons/IC (3).png" alt="Программа лояльности" class="advantage__icon" width="80" height="80">
+                        <h3 class="advantage__title">Программа лояльности</h3>
+                        <p class="advantage__text">
+                            Накапливайте баллы за&nbsp;каждую покупку и&nbsp;обменивайте их&nbsp;на&nbsp;скидки 
+                            и&nbsp;подарки.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция контактов -->
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2 class="contacts__title">Свяжитесь с&nbsp;нами</h2>
+                <div class="contacts__grid">
+                    <div class="contact-info">
+                        <h3 class="contact-info__title">Контактная информация</h3>
+                        <address>
+                            <p class="contact-info__text">
+                                <strong>Адрес:</strong><br>
+                                г. Москва, ул. Кофейная, д.&nbsp;15, офис 301
+                            </p>
+                            <p class="contact-info__text">
+                                <strong>Телефон:</strong><br>
+                                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                            </p>
+                            <p class="contact-info__text">
+                                <strong>Email:</strong><br>
+                                <a href="mailto:info@revo-coffee.ru">info@revo-coffee.ru</a>
+                            </p>
+                            <p class="contact-info__text">
+                                <strong>Часы работы:</strong><br>
+                                Пн&ndash;Пт: 9:00&nbsp;&mdash; 20:00<br>
+                                Сб&ndash;Вс: 10:00&nbsp;&mdash; 18:00
+                            </p>
+                        </address>
+                    </div>
+
+                    <div class="contact-form">
+                        <h3 class="contact-form__title">Напишите нам</h3>
+                        <form action="#" method="post">
+                            <div class="form-group">
+                                <label for="name">Ваше имя:</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Сообщение:</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="button">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__section">
+                    <img src="assets/img/LOGO.png" alt="Revo Coffee" class="footer__logo" width="120" height="40">
+                    <p class="footer__text">Ваш персонализированный кофе</p>
+                </div>
+
+                <nav class="footer__section">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="#home" class="footer__link">Главная</a></li>
+                        <li><a href="#about" class="footer__link">О&nbsp;нас</a></li>
+                        <li><a href="#products" class="footer__link">Наш кофе</a></li>
+                        <li><a href="#advantages" class="footer__link">Преимущества</a></li>
+                        <li><a href="#contacts" class="footer__link">Контакты</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Мы&nbsp;в&nbsp;соцсетях</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" target="_blank" rel="noopener noreferrer" class="footer__link">ВКонтакте</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer" class="footer__link">Telegram</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer" class="footer__link">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Информация</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Доставка и&nbsp;оплата</a></li>
+                        <li><a href="#" class="footer__link">Возврат и&nbsp;обмен</a></li>
+                        <li><a href="#" class="footer__link">Политика конфиденциальности</a></li>
+                        <li><a href="#" class="footer__link">Публичная оферта</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy;&nbsp;2025 Revo Coffee. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
